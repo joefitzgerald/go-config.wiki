@@ -1,3 +1,3 @@
 `go-config` Information
 
-* [Project Configuration File Format]
+* [[Project Configuration File Format|DotGoFiles]]
