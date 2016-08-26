@@ -1,4 +1,4 @@
-Pleas add the following lines to ~/.bashrc file:
+Please add the following lines to ~/.bashrc file:
 ```
 export GOROOT=$HOME/golang/go 
 export PATH=$PATH:$GOROOT/bin
