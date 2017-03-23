@@ -1,7 +1,12 @@
-Please add the following lines to ~/.bashrc file:
+Assuming that you want to install go libraries and binaries in ~/golang/go (but you can use other locations), please:
+
+run in your shell (starting `terminal.app` or `iterm.app`)
 ```
-export GOROOT=$HOME/golang/go 
-export PATH=$PATH:$GOROOT/bin
+mkdir -p ~/golang/go
 ```
 
-umm... my MacOS box does not have a ~/.bashrc, it has a ~/.bash_profile - same?
+and add the following lines to your shell configuration file which can be either of  `~/.bashrc` or  `~/.bash_profile` which sometimes includes `~/.profile`:
+```
+export GOROOT=$HOME/golang/go
+export PATH=$PATH:$GOROOT/bin
+```
